@@ -1,0 +1,9 @@
+name: homer
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - homer
+  - perl
+  - wget
+  - unzip
