@@ -1,0 +1,17 @@
+name: deseq2
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base=4.3
+  - r-essentials
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - bioconductor-tximport
+  - bioconductor-summarizedexperiment
+  - r-tidyverse
+  - r-data.table
+  - r-ggplot2
+  - r-pheatmap
+  - r-optparse

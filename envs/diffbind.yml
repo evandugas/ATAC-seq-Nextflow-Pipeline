@@ -1,0 +1,13 @@
+name: diffbind
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3
+  - bioconductor-diffbind
+  - bioconductor-deseq2
+  - bioconductor-rsamtools
+  - bioconductor-genomicranges
+  - r-tidyverse
+  - r-optparse
+

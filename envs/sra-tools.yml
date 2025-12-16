@@ -1,0 +1,6 @@
+name: sra-tools-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - sra-tools=3.0.10

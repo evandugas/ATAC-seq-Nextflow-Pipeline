@@ -1,0 +1,7 @@
+name: bowtie2-align-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bowtie2=2.5.1
+  - samtools=1.19.2

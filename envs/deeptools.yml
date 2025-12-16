@@ -1,0 +1,12 @@
+name: deeptools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - deeptools=3.5.5
+  - samtools
+  - bedtools
+  - python
+  - scipy
+  - matplotlib
+  - numpy<2

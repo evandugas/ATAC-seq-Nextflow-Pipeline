@@ -1,0 +1,11 @@
+work/
+results/
+refs/
+.vscode/
+.nextflow*
+*.gz
+*.img
+figures/
+.conda_envs/
+plots/
+.nextflow/

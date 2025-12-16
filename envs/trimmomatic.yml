@@ -1,0 +1,7 @@
+name: trimmomatic-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - trimmomatic=0.39
+  - openjdk
